@@ -1,0 +1,71 @@
+{
+ "handle": "@sonraapp",
+ "css": ".s:not(.dark){background:#F4EFE6;color:#141414} .s:not(.dark) .kick{color:#D7262E;letter-spacing:2px} .s:not(.dark)::before{content:'';position:absolute;width:420px;height:420px;border-radius:50%;background:#F2B705;right:-150px;top:-150px;z-index:0} .s:not(.dark)::after{content:'';position:absolute;width:260px;height:260px;background:#1F4E9C;right:-90px;bottom:-90px;transform:rotate(12deg);z-index:0} .s>*{position:relative;z-index:1} .s .num,.s .handle{position:absolute} .s:not(.dark) .handle{color:#141414;opacity:.7;z-index:2} .cov .handle{color:#F4EFE6 !important} .s:not(.dark) h2{border-left:18px solid #D7262E;padding-left:28px} .cov{background:#1F4E9C !important;color:#F4EFE6 !important} .cov::before{background:#D7262E !important} .cov::after{background:#F2B705 !important} .cov .kick{color:#F2B705 !important}",
+ "slides": [
+  {
+   "kind": "cover",
+   "cls": "cov",
+   "emoji": "⏳",
+   "kicker": "ARALIK GELİYOR",
+   "title": "Aralık'ta kaydettiklerini bitir",
+   "title_size": 124,
+   "promise": "4 haftalık plan. Günde 15 dakika."
+  },
+  {
+   "kind": "text",
+   "emoji": "🗂️",
+   "kicker": "DURUM",
+   "title": "Klasör büyüdü, sen yetişemedin.",
+   "body": "Yılın son ayı geliyor. Kaydettiklerin hâlâ “sonra” diyor. Bu ay o sonra gerçekten gelsin."
+  },
+  {
+   "kind": "text",
+   "emoji": "🎬",
+   "kicker": "1. HAFTA · İZLE",
+   "title": "Kısa olanlardan başla.",
+   "body": "Önce 15 dakikalık videolar. Öğle arasına bir tane, akşama bir tane. Pazar akşamı film ödülün."
+  },
+  {
+   "kind": "text",
+   "emoji": "🍝",
+   "kicker": "2. HAFTA · YAP",
+   "title": "Bir tarif, bir el işi.",
+   "body": "Gece 2'de kaydettiğin o makarnayı bu hafta sonu gerçekten yap. Fotoğrafını çek, kanıt olsun."
+  },
+  {
+   "kind": "text",
+   "emoji": "☕",
+   "kicker": "3. HAFTA · GİT",
+   "title": "O kafeye artık git.",
+   "body": "Yılbaşı kalabalığı başlamadan. Gruba “Cumartesi buraya” yaz, karar çıkmadan kimse itiraz etmesin."
+  },
+  {
+   "kind": "text",
+   "emoji": "🎁",
+   "kicker": "4. HAFTA · SATIN AL",
+   "title": "Hediyeler zaten kayıtlı.",
+   "body": "Ekim'de kaydettiğin hediye fikirlerini aç, notlarına bak. Bu yıl son gün yine çorap yok."
+  },
+  {
+   "kind": "app",
+   "kicker": "İŞİN KOLAY KISMI",
+   "title": "“15 dakikam var” de, o seçsin.",
+   "body": "Keşfet, vaktine göre kaydettiklerinden birini önüne getirir.",
+   "screens": [
+    "/home/claude/sonra-media/reference/app-live/ogrenci-tr-light/kesfet.jpg"
+   ]
+  },
+  {
+   "kind": "end",
+   "dark": true,
+   "kicker": "ARALIK PLANI",
+   "list": [
+    "İzle: kısa olanlar",
+    "Yap: bir tarif",
+    "Git: o kafe",
+    "Al: kayıtlı hediyeler"
+   ],
+   "cta": "Kaydet, ay sonunda kontrol et."
+  }
+ ]
+}

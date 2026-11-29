@@ -1,5 +1,5 @@
 """Kaydırmalı gönderi üretici (HTML -> Playwright). python3 carousel.py <slides.json> <outdir>
-slides.json: {"handle": "@sonraapp", "slides": [{"kind": "cover|text|app|end", ...}]}
+slides.json: {"handle": "@sonraapp", "css": "<isteğe bağlı ek CSS (tema)>", "slides": [{"kind": "cover|text|app|end", ...}]}
 Instagram 1080x1350 (ig-XX.jpg) ve TikTok 1080x1920 (tt-XX.jpg) basar."""
 import json, sys, os, html
 from playwright.sync_api import sync_playwright
@@ -55,7 +55,7 @@ def slide(s, i, n, h, handle):
         inner = (f'<div class="kick">{e(s["kicker"])}</div><div class="list">{items}</div><div class="cta">{e(s["cta"])}</div>'
                  f'<div class="foot"><img class="logo" src="file://{HERE}/logo-transparent.png"><div class="badges">'
                  f'<img src="file://{HERE}/badge-appstore.png"><img src="file://{HERE}/badge-googleplay.png"></div></div>')
-    cls = "s dark" if s.get("dark") else "s"
+    cls = ("s dark" if s.get("dark") else "s") + (" " + s["cls"] if s.get("cls") else "")
     return f'<section class="{cls}" style="height:{h}px"><div class="num">{i}/{n}</div>{inner}<div class="handle">{handle}</div></section>'
 
 def build(spec, out):
@@ -66,7 +66,7 @@ def build(spec, out):
             pg = b.new_page(viewport={"width": 1080, "height": h}, device_scale_factor=1)
             for i, s in enumerate(spec["slides"], 1):
                 tmp = os.path.join(TMP, f"slide-{prefix}-{i}.html")
-                open(tmp, "w").write(f"<html><head><meta charset='utf-8'><style>{CSS}</style></head><body>{slide(s, i, n, h, spec['handle'])}</body></html>")
+                open(tmp, "w").write(f"<html><head><meta charset='utf-8'><style>{CSS}{spec.get('css', '')}</style></head><body>{slide(s, i, n, h, spec['handle'])}</body></html>")
                 pg.goto("file://" + tmp); pg.wait_for_load_state("networkidle"); pg.wait_for_timeout(200)
                 pg.screenshot(path=f"{out}/{prefix}-{i:02d}.jpg", type="jpeg", quality=90, clip={"x": 0, "y": 0, "width": 1080, "height": h})
         b.close()

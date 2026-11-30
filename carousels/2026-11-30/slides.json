@@ -1,0 +1,14 @@
+{
+ "handle": "@sonraapp",
+ "css": ".s:not(.dark){background:#F1ECE1;color:#151515} .s:not(.dark)::before{content:'';position:absolute;inset:0;background-image:radial-gradient(#15151522 2.2px,transparent 2.6px);background-size:22px 22px;-webkit-mask-image:linear-gradient(135deg,#000 0%,transparent 55%);z-index:0} .s>*{position:relative;z-index:1} .s .num,.s .handle{position:absolute;z-index:2} .s:not(.dark) .kick{color:#D8332A;letter-spacing:3px;font-family:'DejaVu Sans Mono',monospace;font-weight:700} .s:not(.dark) h2{border-bottom:10px solid #151515;padding-bottom:22px} .cov{background:#D8332A !important;color:#F1ECE1 !important} .cov::before{background-image:radial-gradient(#00000030 3px,transparent 3.4px) !important;background-size:26px 26px !important} .cov .kick{color:#151515 !important;background:#F6D23A;display:inline-block;padding:8px 18px;align-self:flex-start} .cov .handle,.cov .num{color:#F1ECE1}",
+ "slides": [
+  {"kind": "cover", "cls": "cov", "emoji": "🛒", "kicker": "SİBER PAZARTESİ", "title": "Sepeti onaylamadan 5 soru", "title_size": 132, "promise": "İndirim bitmeden 30 saniyeni ayır."},
+  {"kind": "text", "emoji": "🧾", "kicker": "DURUM", "title": "Sepette 23 ürün. Hatırladığın 2.", "body": "Kara Cuma'dan beri sepete attığın her şey bugün “son fırsat” diye bağırıyor. Önce bir dur."},
+  {"kind": "text", "emoji": "🤔", "kicker": "SORU 1", "title": "İndirim olmasa da alır mıydım?", "body": "Cevap hayırsa bu bir fırsat değil, bahane. Sepetten çıkar, gönlün rahat etsin."},
+  {"kind": "text", "emoji": "⏳", "kicker": "SORU 2", "title": "Ne zamandır istiyorum?", "body": "Dün bir reelste gördüysen bekle. Ekim'de kaydettiysen gerçekten istiyorsun demektir."},
+  {"kind": "text", "emoji": "📦", "kicker": "SORU 3", "title": "Evde yeri belli mi?", "body": "Nereye koyacağını bilmiyorsan büyük ihtimalle kargo kutusunun içinde yaşayacak."},
+  {"kind": "text", "emoji": "🏷️", "kicker": "SORU 4", "title": "Fiyat gerçekten düştü mü?", "body": "Geçen ayki fiyatına bir bak. Kocaman “%70” bazen sadece yeni bir etiket."},
+  {"kind": "app", "kicker": "SORU 5", "title": "Yarın da ister miyim?", "body": "Linki kaydet, 24 saat sonra bak. Hâlâ istiyorsan al. Notun da yanında dursun.", "screens": ["/home/claude/sonra-media/reference/app-live/alisveris-tr-dark/liste-filtre-satin-al.jpg"]},
+  {"kind": "end", "dark": true, "kicker": "SEPETTEN ÖNCE", "list": ["İndirimsiz alır mıydım?", "Ne zamandır istiyorum?", "Yeri belli mi?", "Fiyat düştü mü?", "Yarın da ister miyim?"], "cta": "İstediklerini kaydet, kararı sonra ver."}
+ ]
+}

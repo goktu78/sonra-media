@@ -63,6 +63,13 @@ Müzik/örnek kredileri (2026-11-28): Samples (CC0): Versilian Community Sample 
 
 Müzik/örnek kredileri (2026-11-26; video 2 yalnız VCSL, fontlar Press Start 2P + Pixelify Sans OFL): Samples (CC0): FreePats project (freepats.zenvoid.org), Versilian Community Sample Library (Versilian Studios). Fontlar: Patrick Hand, Mali (OFL). Efektler: earshot (MIT, kodla sentez).
 
+## Özellik log (1 Aralık'tan itibaren her video bir özelliği göstermek için yapılır)
+
+| Tarih | Video | Özellik | Ekranlar |
+|---|---|---|---|
+| 2026-12-01 | 2026-12-01-2 (18:30) | Keşfet "Ne yapabilirim?" (dolaylı) | ogrenci-tr-dark/kesfet |
+| 2026-12-01 | 2026-12-01-1 (12:30) | Yap kategorisi / kart destesi (dolaylı) | seyahat-tr-light/kart-yap |
+
 ## Kaydırmalı log
 
 | Tarih | Klasör | Konu | Ekranlar |

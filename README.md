@@ -74,6 +74,7 @@ Müzik/örnek kredileri (2026-11-26; video 2 yalnız VCSL, fontlar Press Start 2
 
 | Tarih | Klasör | Konu | Ekranlar |
 |---|---|---|---|
+| 2026-12-02 (15:30) | carousels/2026-12-02 | Gündem yıl özeti (Wrapped) haftası: "Özetinde çıkmayacak 6 şey" — kaydedip dinlemediklerin (yol podcast'i, arkadaş albümü, reelsteki şarkı, spor listesi, dil podcast'i, lo-fi); özellik: Dinle kart destesi (Geç/Bitirdim/Aç); 9 slayt, silkscreen-poster dili (turuncu/kobalt, Anton OFL, tram dokusu) | genel-tr-light kart-dinle + kart-dinle-2 |
 | 2026-11-30 (15:30) | carousels/2026-11-30 | Gündem Siber Pazartesi: "Sepeti onaylamadan 5 soru" (indirimsiz alır mıydım, ne zamandır istiyorum, yeri belli mi, fiyat düştü mü, yarın da ister miyim), 8 slayt, tram dokulu kırmızı/krem | alisveris-tr-dark liste-filtre-satin-al |
 | 2026-11-29 (15:30) | carousels/2026-11-29 | Gündem Aralık geliyor: "Aralık'ta kaydettiklerini bitir" — 4 haftalık plan (İzle/Yap/Git/Satın Al), 8 slayt, Bauhaus paleti | ogrenci-tr-light kesfet |
 | 2026-11-25 (15:30) | carousels/2026-11-25 | Efsane Cuma: "Sepetin seni ele veriyor" — 5 alışverişçi tipi (Alarmcı, Sepet bekçisi, Dedektif, Stokçu, İadeci), 9 slayt | alisveris-tr-light ekle + arama-indirim |

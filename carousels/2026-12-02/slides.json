@@ -1,0 +1,81 @@
+{
+ "handle": "@sonraapp",
+ "css": ".s:not(.dark){background:#F4EBDD;color:#1E2A78} .s:not(.dark)::before{content:'';position:absolute;inset:0;background-image:radial-gradient(#1E2A7814 1.6px,transparent 2px),radial-gradient(#F25C2A10 1.4px,transparent 1.8px);background-size:9px 9px,13px 13px;background-position:0 0,5px 7px;z-index:0} .s:not(.dark)::after{content:'';position:absolute;right:-140px;top:-140px;width:460px;height:460px;border-radius:50%;background:#F25C2A;opacity:.9;mix-blend-mode:multiply;z-index:0} .s>*{position:relative;z-index:1} .s .num,.s .handle{position:absolute;z-index:2} .s:not(.dark) .kick{color:#F25C2A;letter-spacing:4px;font-weight:900} .s:not(.dark) h2{font-family:Anton;font-weight:400;font-size:104px;line-height:1.02;text-shadow:5px 5px 0 #F25C2A66} .s:not(.dark) .emo{filter:saturate(.85)} .cov{background:#F25C2A !important;color:#1E2A78 !important} .cov::after{background:#1E2A78 !important;right:-180px !important;top:auto !important;bottom:-230px;width:430px !important;height:430px !important;opacity:.95 !important} .cov h1{font-family:Anton;font-weight:400;line-height:.98;text-shadow:7px 7px 0 #F4EBDD} .cov .kick{color:#F4EBDD !important;background:#1E2A78;display:inline-block;padding:10px 20px;align-self:flex-start} .cov .promise{color:#1E2A78} .cov .handle{color:#F4EBDD} .s:not(.dark) .num{color:#F4EBDD;opacity:1} .cov .promise{max-width:700px}",
+ "slides": [
+  {
+   "kind": "cover",
+   "cls": "cov",
+   "emoji": "🎧",
+   "kicker": "YIL ÖZETİ HAFTASI",
+   "title": "Özetinde çıkmayacak 6 şey",
+   "title_size": 176,
+   "promise": "“Sonra dinlerim” dediklerin. Hepimiz yaptık."
+  },
+  {
+   "kind": "text",
+   "emoji": "📊",
+   "kicker": "DURUM",
+   "title": "Yıl özetin hazır. Ya kaydettiklerin?",
+   "body": "Müzik uygulaman ne dinlediğini anlatacak. Dinlerim deyip kaydettiklerini anlatmayacak. Onları biz sayalım."
+  },
+  {
+   "kind": "text",
+   "emoji": "🚗",
+   "kicker": "1 · YOL PODCAST'İ",
+   "title": "Yol için kaydettiğin 3 saatlik podcast",
+   "body": "Yol 40 dakikaydı. Bölümün tanıtım kısmı bile bitmedi."
+  },
+  {
+   "kind": "text",
+   "emoji": "💿",
+   "kicker": "2 · ARKADAŞ TAVSİYESİ",
+   "title": "“Bunu mutlaka dinle” albümü",
+   "body": "Arkadaşına “efsaneymiş” dedin. Hâlâ ilk şarkıdasın, o da yarısında kaldı."
+  },
+  {
+   "kind": "text",
+   "emoji": "🔍",
+   "kicker": "3 · REELSTEKİ ŞARKI",
+   "title": "Bir videoda duyduğun o şarkı",
+   "body": "Videoyu kaydettin. Şarkının adı yorumlardaydı. Yorumları kim okur ki?"
+  },
+  {
+   "kind": "text",
+   "emoji": "🏋️",
+   "kicker": "4 · SPOR LİSTESİ",
+   "title": "“Spor için” diye kurduğun liste",
+   "body": "Listeyi hazırlamak iki saat sürdü. Spor salonuna gitmek hâlâ sırada bekliyor."
+  },
+  {
+   "kind": "text",
+   "emoji": "🗣️",
+   "kicker": "5 · DİL PODCAST'İ",
+   "title": "Ocak'a bıraktığın dil podcast'i",
+   "body": "Ocak yine geliyor. İyi haber: ikinci şansın var."
+  },
+  {
+   "kind": "app",
+   "kicker": "6 · ODAK LİSTESİ",
+   "title": "Odaklanmak için kaydettiğin lo-fi",
+   "body": "Kaydettin, sonra telefonla oyalandın. Sonra'da hepsi Dinle'de sırayla bekliyor: Geç, Bitirdim ya da Aç.",
+   "screens": [
+    "/home/claude/sonra-media/reference/app-live/genel-tr-light/kart-dinle.jpg",
+    "/home/claude/sonra-media/reference/app-live/genel-tr-light/kart-dinle-2.jpg"
+   ]
+  },
+  {
+   "kind": "end",
+   "dark": true,
+   "kicker": "ÖZETE GİRMEYENLER",
+   "list": [
+    "Yol podcast'i",
+    "Arkadaşın albümü",
+    "Reelsteki şarkı",
+    "Spor listesi",
+    "Dil podcast'i",
+    "Lo-fi listesi"
+   ],
+   "cta": "Yıl bitmeden birini dinle."
+  }
+ ]
+}

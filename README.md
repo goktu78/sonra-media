@@ -32,6 +32,7 @@ sonra. tanıtım videoları ve sosyal medya görselleri.
 | 2026-12-01 | 2026-12-01-1 (12:30, IG+TikTok) | SESLİ (10,0 sn), stil rubber-hose (1930s Rubber Hose Cartoon). Tanıdık an (yılbaşı tatili bavulu). Kanca "Valiz yine kapanmıyor mu?" → canlı valiz karakteri, eldivenler kapağa bastırıyor → her vuruşta bir eşya uçup valize giriyor (kazak, ayakkabı, fön, tişört, şemsiye, ayıcık), valiz şişiyor; telefonda kayıtlı "7 gün tek çanta" videosu, damga "İZLENMEDİ" → orkestra susar, valiz titrer → PAT! patlıyor, çorap kafasına düşüyor, gözler fırıl fırıl → iris → gerçek Yap kartı "Bavul hazırlama: 7 gün tek çanta" (seyahat-tr-light kart-yap) → logo + rozetler, altta yine şişkin valiz (döngü). Altyazılar: "Bu sefer tek çantayla gidecektin!" / "Videosunu kaydettin, izlemedin." | TR | ElevenLabs Cavit (eleven_v4) · müzik: Opuscar sampler 150 bpm ragtime (tuba staccato, upright piyano stride, klarnet staccato, ksilofon, woodblock, crash, sordinalı trompet, glockenspiel — VSCO2 CE/VCSL CC0) + pluck.py banjo · efekt: earshot (pop/mouth, knock/hollow, whoosh/stick, notify/pop, tick/wood, bag/drop, zipper/jacket, balloon/burst, explosion/near, cloth/flag, land/wood, purchase/chime) + kodla sentez slide-whistle ve boing · fontlar Shrikhand, IM Fell English SC (OFL) · isAiGenerated:true |
 | 2026-12-01 | 2026-12-01-2 (18:30, IG+TikTok+YouTube) | SESLİ (10,2 sn), stil art-deco (Art Deco). Gündem: Milli Piyango yılbaşı büyük ikramiyesi 1 milyar TL. Kanca "PİYANGO SANA ÇIKTI!" (altın başlık barı) → ampullü pano "1 000 000 000 ₺" tek tek yanıyor → kapı ikiye ayrılıyor: "LİSTEN" — Gün doğumunu izlemek / Annemle kahvaltı / O kitabı bitirmek, fiyat çarkları dönüp zümrüt "0 ₺"ye düşüyor → kapı kapanır, sessizlik + saat tıkı, ampuller şalter sesleriyle teker teker sönüyor, yalnız "0 ₺" kalıyor (zümrüt) → basamaklı kemer açılıyor: gerçek Keşfet "Ne yapabilirim?" (ogrenci-tr-dark kesfet) → logo + rozetler, pano yeniden yanıyor (döngü). Altyazılar: "Bir milyar çıksa, ilk ne yapardın?" / "Listene baktım. Hiçbiri bir milyar tutmuyor." | TR | ElevenLabs Zuhal (eleven_v4) · müzik: Opuscar sampler 120 bpm foxtrot (kontrbas pizz, Salamander kuyruklu piyano CC BY 3.0, snare/hi-hat, klarnet, glockenspiel, arp, vibrafon, tubular bells, asma zil, sordinalı trompet — VSCO2 CE/VCSL CC0) · efekt: earshot (tick/metal, whoosh/heavy, swipe/hand, coin/cup, clock/mechanical, switch/panel, notify/pop, purchase/chime) · fontlar Limelight, Poiret One, Josefin Sans (OFL) · isAiGenerated:true |
 | 2026-12-03 | 2026-12-03-1 (18:30, IG+TikTok+YouTube) | YAZILI (10,4 sn), stil pop-art (Pop Art). Özellik: yapay zekâ otomatik kategori. Tanıdık an: "poşet içinde poşet". Kanca "POŞET İÇİNDE POŞET Mİ?" → kırmızı zeminde şişkin poşet baskısı "KAYDEDİLENLER 1.284" (ağzından link kartları taşıyor), hızlanan damgalarla bir duvar dolusu aynı poşet → "ARANAN: O KAFE", merkezdeki poşete dalış, her kart dönüşünde içinden yine poşet (ÖNEMLİ → ÇOK ÖNEMLİ → ACİL), kısa sessizlik, damga "YİNE POŞET." → geri çekilme, renk dalgası duvarı kategori karolarına çeviriyor (İZLE/GİT/OKU/SATIN AL/DİNLE/YAP) → baskı telefon içinde gerçek liste ekranı (genel-tr-light liste), kamera "İzle 3 · Git 3 · Oku 2" çiplerine yaklaşıyor, çipler kırmızı halkayla işaretleniyor → logo + rozetler, altta yine KAYDEDİLENLER poşeti (döngü). Etiket "Otomatik: İzle · Git · Oku", altyazı "Sonra kendisi ayırıyor." | TR | Seslendirme yok · müzik: Opuscar sampler 128 bpm exotica (jazz bass Sneakybass, marimba, sert tokmak vibrafon, conga, shaker, el çırpma, staccato trompet, bas davul — Karoryfer/VCSL/VSCO2 CE CC0) · efekt: earshot (stamp/press, flick/paper, crisp_packet/rustle, whoosh/airy, slide/paper, marker/whiteboard, heavy_drop/floor, notify/pop, purchase/chime) · fontlar Anton, Archivo Black (OFL) · isAiGenerated:false |
+| 2026-12-05 | 2026-12-05-1 (18:30, IG+TikTok+YouTube) | SESLİ (10,9 sn), stil watercolor (Watercolor Brush). Özellik: kayda not ekleme ("Notum"). Tanıdık an (yılbaşı/hediye sezonu): kanca "Bu lambayı neden kaydettin?" → suluboya defter sayfasında kendini boyayan masa lambası, "kaydedildi · 14 Ağustos", el yazısı tahminler "salona mı? / ofise mi? / kendime mi?" + boyanan soru işareti → fırça kenarı silmesi, sessizlik, mesaj balonu "Annem: Doğum günüm dündü.", el yazısı "doğum günü hediyesi!", takvim "4 ARALIK" vermilyon halka, pastanın mumu sönüyor → sayfa çevrilir, boyalı telefonda gerçek detay ekranı (alisveris-tr-dark detay-1 "Minimal masa lambası"), kamera "Notum" kutusuna yaklaşır (yer tutucu: "Doğum günü hediyesi"), vermilyon fırça halkası, etiket "Kayda not ekle" → logo + rozetler, alttaki lamba yeniden boyanmaya başlar (döngü). Altyazı "Bir dahakine Sonra'da not bırak." | TR | ElevenLabs Deniz Sab (eleven_v4) · müzik: Opuscar sampler 96 bpm (kalimba, naylon gitar FreePats, glockenspiel VCSL, Salamander piyano CC BY 3.0) · efekt: earshot (slide/paper, pencil/write, whoosh/airy, notify/pair, marker/whiteboard, blow/puff, page/turn, success/triad) · fontlar Cormorant Garamond, Caveat (OFL) · isAiGenerated:true |
 
 Plan (1 Aralık, Göktuğ: "videolar çok yoğunlaştı, izlenmeler düştü"): iki günde bir tek video (3, 5, 7 Aralık…), 18:30 IG+TikTok+YouTube; yazılı/sesli videolar dönüşümlü (3 Aralık yazılı); kaydırmalı yalnız video olmayan Pzt/Çrş/Cum/Paz.
 
@@ -43,6 +44,7 @@ Eski format (25 Kasım): 12–18 sn, 3–4 sahne, 0. karede `hook()` kanca kart�
 
 | Tarih | Video | Stil | Kategori | Yazılı/Sesli |
 |---|---|---|---|---|
+| 2026-12-05 | 2026-12-05-1 (18:30) | watercolor (Watercolor Brush) | resim/illüstrasyon | sesli |
 | 2026-12-03 | 2026-12-03-1 (18:30) | pop-art (Pop Art) | baskı/printmaking | yazılı |
 | 2026-12-01 | 2026-12-01-2 (18:30) | art-deco (Art Deco) | grafik/tipografi (graphic & type) | sesli |
 | 2026-12-01 | 2026-12-01-1 (12:30) | rubber-hose (1930s Rubber Hose Cartoon) | çizgi film (cartoons) | sesli |
@@ -55,6 +57,7 @@ Eski format (25 Kasım): 12–18 sn, 3–4 sahne, 0. karede `hook()` kanca kart�
 | 2026-11-26 | 2026-11-26-2 (12:30) | pixel-rpg (16-bit Pixel RPG) | oyun | sesli |
 | 2026-11-26 | 2026-11-26-1 | crayon-book (Crayon Picture Book) | resim/illüstrasyon (çocuk kitabı) | sesli |
 
+Müzik/örnek kredileri (2026-12-05, sesli video): Samples (CC0): FreePats project (freepats.zenvoid.org), Versilian Community Sample Library (Versilian Studios). Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Fontlar (OFL): Cormorant Garamond, Caveat. Efektler: earshot (MIT, kodla sentez). Ses: ElevenLabs (yapay zekâ seslendirme).
 Müzik/örnek kredileri (2026-12-03, yazılı video — yapay zekâ ses/müzik yok): Samples (CC0): Karoryfer Samples / sfzinstruments, VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios). Fontlar (OFL): Anton, Archivo Black. Efektler: earshot (MIT, kodla sentez).
 Müzik/örnek kredileri (2026-12-01, sesli gün): Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios). Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Banjo: core/audio/pluck.py fiziksel modelleme. Fontlar (OFL): Shrikhand, IM Fell English SC, Limelight, Poiret One, Josefin Sans. Efektler: earshot (MIT, kodla sentez). Ses: ElevenLabs (yapay zekâ seslendirme).
 
@@ -70,6 +73,7 @@ Müzik/örnek kredileri (2026-11-26; video 2 yalnız VCSL, fontlar Press Start 2
 
 | Tarih | Video | Özellik | Ekranlar |
 |---|---|---|---|
+| 2026-12-05 | 2026-12-05-1 (18:30) | Kayda not ekleme — "Notum" kutusu (kamera yaklaşır, fırça halkası) | alisveris-tr-dark/detay-1 |
 | 2026-12-03 | 2026-12-03-1 (18:30) | Yapay zekâ otomatik kategori (renk dalgası → liste çipleri İzle/Git/Oku) | genel-tr-light/liste |
 | 2026-12-01 | 2026-12-01-2 (18:30) | Keşfet "Ne yapabilirim?" (dolaylı) | ogrenci-tr-dark/kesfet |
 | 2026-12-01 | 2026-12-01-1 (12:30) | Yap kategorisi / kart destesi (dolaylı) | seyahat-tr-light/kart-yap |
@@ -89,13 +93,13 @@ Müzik/örnek kredileri (2026-11-26; video 2 yalnız VCSL, fontlar Press Start 2
 | Ses | voice_id | Son kullanım |
 |---|---|---|
 | Deniz | KAGDtM2gzDrjWlUp2KNe | 2026-11-28 |
-| Deniz Sab | PNOYtBiXC3ciuXQCrLfL | 2026-11-26 |
+| Deniz Sab | PNOYtBiXC3ciuXQCrLfL | 2026-12-05 |
 | Cavit | lxZLq5dcyw12UangGJgN | 2026-12-01 |
 | Zuhal | Xen0soH4tcGo78ododZU | 2026-12-01 |
 | Ahmet | ZsYcqahfiS2dy4J6XYC5 | 2026-11-28 |
 | EN: Elena | w4DBBAtZhQtfCihqCw5b | 2026-11-23 |
 
-Son sesli gün 2026-12-01: Cavit (12:30) + Zuhal (18:30) → Perşembe 3 Aralık öncelik Deniz Sab + Deniz/Ahmet (en uzun süredir kullanılmayanlar).
+Son sesli video 2026-12-05: Deniz Sab → sonraki sesli videoda (9 Aralık) öncelik Deniz veya Ahmet.
 
 ## Müzik kütüphanesi (ElevenLabs Music, telifsiz)
 

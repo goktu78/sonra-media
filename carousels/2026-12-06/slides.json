@@ -1,0 +1,79 @@
+{
+ "handle": "@sonraapp",
+ "css": ".s:not(.dark){background:#EFE6D2;color:#1A1714} .s:not(.dark)::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(-12deg,#1A171409 0 2px,transparent 2px 11px),repeating-linear-gradient(78deg,#1A171406 0 1px,transparent 1px 17px);z-index:0} .s:not(.dark)::after{content:'';position:absolute;left:0;right:0;bottom:0;height:150px;background:repeating-linear-gradient(90deg,#1A1714 0 3px,transparent 3px 26px);opacity:.07;z-index:0} .s>*{position:relative;z-index:1} .s .num,.s .handle{position:absolute;z-index:2} .s:not(.dark) .kick{font-family:Bitter;font-weight:900;color:#B3261E;letter-spacing:5px;border-top:6px solid #1A1714;border-bottom:6px solid #1A1714;padding:10px 0;align-self:flex-start} .s:not(.dark) h2{font-family:Bitter;font-weight:900;font-size:92px;line-height:1.04;letter-spacing:-1px} .s:not(.dark) p{font-family:Bitter;font-weight:500;font-size:44px} .s:not(.dark) .emo{filter:grayscale(1) contrast(1.6);opacity:.9} .cov{background:#1A1714 !important;color:#EFE6D2 !important} .cov::before{background-image:repeating-linear-gradient(-12deg,#EFE6D20d 0 2px,transparent 2px 11px) !important} .cov::after{background:#B3261E !important;opacity:1 !important;height:34px !important;bottom:110px !important} .cov h1{font-family:Bitter;font-weight:900;line-height:.98;letter-spacing:-2px} .cov .kick{color:#EFE6D2 !important;background:#B3261E;padding:10px 22px !important;border:0 !important;align-self:flex-start} .cov .promise{font-family:Bitter;color:#EFE6D2;max-width:780px} .cov .emo{filter:grayscale(1) invert(1) contrast(1.4) !important} .cov .handle,.cov .num{color:#EFE6D2} .s:not(.dark) .num{color:#B3261E;opacity:1;font-family:Bitter;font-weight:800} .s:not(.dark) .handle{font-family:Bitter} .dark .cta,.dark .list{font-family:Bitter} .dark .list b{color:#E9B949} .s .phones{margin-top:26px} .cov h1{max-width:880px}",
+ "slides": [
+  {
+   "kind": "cover",
+   "cls": "cov",
+   "emoji": "❄️",
+   "kicker": "KIŞ GELDİ",
+   "title": "Kışlık kaydettiklerin nerede?",
+   "title_size": 122,
+   "promise": "Ağustosta “kışın lazım olur” dediğin 5 şey."
+  },
+  {
+   "kind": "text",
+   "emoji": "🌡️",
+   "kicker": "DURUM",
+   "title": "Sıcakta kış için kaydettin",
+   "body": "Mont, sahlep tarifi, kar tatili. Hepsi bir yerde duruyor. Sadece neresi olduğunu kimse bilmiyor."
+  },
+  {
+   "kind": "text",
+   "emoji": "🧥",
+   "kicker": "1 · MONT",
+   "title": "Yazın gördüğün o indirimli mont",
+   "body": "Fiyatı da güzeldi, kaydettin. Şimdi üşüyorsun ve galeride 2.400 ekran görüntüsü var."
+  },
+  {
+   "kind": "text",
+   "emoji": "☕",
+   "kicker": "2 · SAHLEP",
+   "title": "Evde tarçınlı sahlep tarifi",
+   "body": "Ölçüler videonun içinde söyleniyordu. Hangi hesaptı, hangi ay? Bilen yok."
+  },
+  {
+   "kind": "text",
+   "emoji": "🍲",
+   "kicker": "3 · ÇORBA",
+   "title": "Hep sonraya kalan o çorba",
+   "body": "Dışarıda sulu kar var, mutfaktasın. Tarif ise üç yüz reelin arasında kayboldu."
+  },
+  {
+   "kind": "text",
+   "emoji": "🏔️",
+   "kicker": "4 · KAR TATİLİ",
+   "title": "Dağdaki o küçük otel",
+   "body": "Gruba “şuraya gidelim” diye atacaktın. Yılbaşına üç hafta kaldı, otelin adı aklında yok."
+  },
+  {
+   "kind": "text",
+   "emoji": "🧶",
+   "kicker": "5 · ATKI",
+   "title": "Kışın başlarım dediğin atkı",
+   "body": "Yünü bile aldın. Örgü videosu hâlâ kayıtlarda bir yerde, yün de dolapta."
+  },
+  {
+   "kind": "app",
+   "kicker": "6 · ÇÖZÜM",
+   "title": "Bir kelime yaz, gerisini bulsun",
+   "body": "Sonra'da kayıtlarının içinde arama var. “mont” yaz, saniyede karşında.",
+   "screens": [
+    "/home/claude/sonra-media/reference/app-live/alisveris-tr-light/arama-mont.jpg"
+   ]
+  },
+  {
+   "kind": "end",
+   "dark": true,
+   "kicker": "KIŞLIK LİSTEN",
+   "list": [
+    "İndirimli mont",
+    "Tarçınlı sahlep",
+    "Üşüyünce çorba",
+    "Dağdaki otel",
+    "Örgü videosu"
+   ],
+   "cta": "Bu hafta sonu birini bul."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # tugpiksel — günlük "pratik bilgi" videosu
 
-Her gün 2 video (farklı alanlardan iki konu): Göktuğ'un pixel art avatarı altta ortada konuşur, arkada konuyla ilgili gerçek stok
+Her gün 2 normal video + 1 etkileşim videosu (sadece Instagram), iki günde bir story. Ana alan TEKNOLOJİ (Göktuğ'un tercihi): Göktuğ'un pixel art avatarı altta ortada konuşur, arkada konuyla ilgili gerçek stok
 fotoğraflar ve kodla çizilmiş hareketli grafikler oynar. Ses, Göktuğ'un ElevenLabs klonu. Videolar 13:00 ve 19:00'da
 tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 
@@ -13,8 +13,8 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 
 ## Adımlar
 0. Bu adımları iki konu için uygula (2–9), sonra log'a iki satır yaz.
-1. **Konu seç** — `tugpiksel/log.md`'ye bak, tekrar etme. Alanlar dönüşümlü: telefon/teknoloji, ev, mutfak, para/tasarruf, sağlık-güvenlik (sadece genel, doğrulanmış bilgi), yol/araba, resmi işlemler (e-Devlet vb.), iş/okul verimliliği. Bilgiyi web aramasıyla doğrula; yanlış ya da abartılı iddia yok.
-2. **Senaryo (28–38 sn, ~70–95 kelime)**
+1. **Konu seç** — `tugpiksel/log.md`'ye bak, tekrar etme. Alan: TEKNOLOJİ — telefon (iPhone/Android gizli ayarlar, pil, depolama, güvenlik), yapay zekâ araçları ve promptlar, bilgisayar/Windows/Mac kısayolları, internet güvenliği ve dolandırıcılıklar, uygulamalar, Wi-Fi/modem, sosyal medya ayarları, e-Devlet/dijital işlemler. Teknoloji dışı konu yok. Bilgiyi web aramasıyla doğrula; yanlış ya da abartılı iddia yok.
+2. **Senaryo (25–32 sn, ~60–75 kelime — kredi için kısa tut)**
    - 0–2 sn güçlü kanca (izleyicinin hatası / şaşırtıcı sonuç), sonra "Sebebi şu:", ortada merak sorusu ("Peki …?"), net uygulanabilir adım, en sonda:
      "Hemen … . Bu videoyu da Sonra'ya kaydet, senin yerine otomatik kategorilesin."
    - `work/script.txt` = altyazı metni (doğru yazım: Ayarlar'a, Sonra'ya, %80 yerine "yüzde seksen" yaz — sayıları yazıyla yaz).
@@ -41,3 +41,20 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
    - Metin: kanca cümlesi + 1–2 cümle özet + "Kaydet, lazım olacak 📌" + 4–8 Türkçe hashtag (#pratikbilgi her zaman). Instagram ve YouTube açıklamasına görsel kredisi: "Görseller: <yazar> (<lisans>) / Wikimedia Commons".
    - YouTube başlığı: konu + emoji + #shorts.
 10. **Log** — `tugpiksel/log.md`'ye satır ekle (tarih, konu, kategori, görseller+lisans, Buffer post id'leri), commit + push.
+
+## Etkileşim videosu (her gün, SADECE Instagram, 20:30)
+- Amaç yorum toplamak. Videoda değerli bir bilginin ÖZETİ verilir, tam hali "Yoruma LİSTE yaz, sana mesajla göndereyim" ile DM'den gider.
+- Anahtar kelime HER ZAMAN `LİSTE` (Göktuğ'un otomasyon aracında [LinkDM/ManyChat] tek kural kurulu: yorumda LİSTE geçerse DM ile https://github.com/goktu78/sonra-media/blob/main/tugpiksel/LISTE.md linki gider). Kelimeyi değiştirme.
+- Konu fikirleri: 5 hazır prompt (farklı alanlar), ücretsiz yapay zekâ siteleri, telefonda gizli ayarlar listesi, Windows/Mac kısayol listesi, dolandırıcılık mesajı örnekleri, ücretsiz kurs/kaynak listesi, uygulama önerileri…
+- Senaryo 15–22 sn (~40–50 kelime): kanca → listenin maddelerinin SADECE adları → "…tam haliyle istiyorsan, yoruma LİSTE yaz, sana mesajla göndereyim." (Seslendirmede "liste" küçük; altyazıda LİSTE.) sonra_cta YOK.
+- Sahne akışı: photo → slam → steps (madde adları) → `comment_cta` {keyword:"LİSTE", type_at:"liste", dm_at:"mesajla", dm_text:"İşte …, hepsi burada →"}.
+- `tugpiksel/LISTE.md` dosyasının EN ÜSTÜNE (başlık + sonra. satırının altına, ilk `---`'den sonra) yeni bölüm ekle: `## <tarih> — <başlık>` ve maddelerin tam, kopyalanabilir, gerçekten işe yarar içeriği (kod bloklarıyla). Eski bölümleri silme. Bilgiyi doğrula.
+- Dosya `tugpiksel/YYYY-MM-DD-e.mp4`. Buffer'da yalnız Instagram (reel, shouldShareToFeed true, isAiGenerated false), 20:30. Açıklama: kanca + madde adları + "👇 Yoruma LİSTE yaz, tam halini DM'den göndereyim." + 5–6 hashtag + görsel kredisi.
+
+## Story (iki günde bir, sadece Instagram) — ayrı görev çalıştırır
+- 3 kare, `scripts/stories.py SPEC OUTDIR` (spec örneği: `tugpiksel/stories/2026-12-06/spec.json`; tipler cover / question / link).
+  - Kare 1 `cover`: günün videosunun stok fotoğrafı + merak cümlesi (tag "BUGÜN 19:00").
+  - Kare 2 `question`: günün konusuna bağlı tek soru + "Yanıtla — …" (DM'e yanıt iste; Buffer anket çıkartması ekleyemez).
+  - Kare 3 `link`: dönüşümlü — çift sayılı story gününde LISTE.md (en son liste başlığı), diğerinde sonra. uygulaması (App Store https://apps.apple.com/tr/app/id6819872471 / Google Play https://play.google.com/store/apps/details?id=com.goktug.sonra) "Kaydettiklerin kaybolmasın" mesajıyla. Buffer `metadata.instagram.link`.
+- Kareleri `tugpiksel/stories/YYYY-MM-DD/` altına push et, SHA'lı raw URL ile 19:30 / 19:31 / 19:32'ye zamanla (type story, shouldShareToFeed false). Her kareye bak; yazılar y=250–1600 arasında, emoji yok (font çizemiyor).
+- Buffer ücretsiz plan en fazla 10 zamanlanmış gönderi; dolarsa story'yi bir sonraki boş zamana kaydır ve raporda söyle.

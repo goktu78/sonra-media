@@ -520,20 +520,71 @@ class Steps(Beat):
         x0 = 110
         d.text((x0, 220 + (1 - e) * 30), tr_upper(self.s.get('title', '')), font=F(SEMI, 34), fill=MUTE)
         d.text((x0, 265 + (1 - e) * 30), self.s.get('head', ''), font=F(BLACK, 70), fill=PAPER)
-        y = 430; n = len(self.s['items'])
+        n = len(self.s['items']); rh = 128 if n <= 4 else 100; gap = rh + (22 if n <= 4 else 16); fs_ = 50 if n <= 4 else 44
+        y = 420
         cur = max([k for k in range(n) if t >= self.ts[k]] or [-1])
         for k, (txt, _) in enumerate(self.s['items']):
             a = ease_out((t - self.ts[k]) / .35); on = a > 0
             done = k < cur
-            rrect(d, (x0 - (1 - a) * 30 if on else x0, y, 970, y + 128), 30,
+            rrect(d, (x0 - (1 - a) * 30 if on else x0, y, 970, y + rh), 30,
                   fill=(36, 40, 58) if on else (22, 24, 36), outline=YEL if k == cur else None, width=4)
-            cx, cy = x0 + 70, y + 64
-            d.ellipse((cx - 40, cy - 40, cx + 40, cy + 40), fill=(GRN if done else YEL) if on else (44, 47, 66))
+            cx, cy = x0 + 70, y + rh // 2
+            d.ellipse((cx - 36, cy - 36, cx + 36, cy + 36), fill=(GRN if done else YEL) if on else (44, 47, 66))
             if done: icon_check(d, cx, cy, 20, INK, 9)
             else:
                 f = F(BLACK, 46); s = str(k + 1); d.text((cx - text_w(d, s, f) / 2, cy - 30), s, font=f, fill=INK if on else MUTE)
-            d.text((x0 + 140, y + 34), txt, font=F(BLACK, 50), fill=PAPER if on else (70, 74, 96))
-            y += 150
+            d.text((x0 + 140, cy - fs_ * 0.62), txt, font=F(BLACK, fs_), fill=PAPER if on else (70, 74, 96))
+            y += gap
+        return im
+
+class CommentCTA(Beat):
+    """'Yoruma KELİME yaz' : comment box types the keyword, sends, DM notification arrives"""
+    def setup(self):
+        self.kw = self.s.get('keyword', 'LİSTE')
+        self.type_t = self.sub_t('type_at', .35); self.dm_t = self.sub_t('dm_at', .75)
+        self.send_t = self.type_t + 0.12 * len(self.kw) + .25
+        self.sfx += [(self.t0, 'whoosh_1', -10), (self.t0 + .15, 'open', -12)]
+        self.sfx += [(self.type_t + k * .12, 'click2', -12) for k in range(len(self.kw))]
+        self.sfx += [(self.send_t, 'pop', -6), (self.dm_t, 'ding', -8), (self.dm_t + .08, 'confirm', -12)]
+    def render(self, t):
+        im = BG.copy(); d = ImageDraw.Draw(im); u = t - self.t0; e = ease_out(u / .4)
+        f1 = F(BLACK, 92)
+        L = text_layer([('YORUMA', None)], f1, PAPER); paste_scaled(im, L, W / 2, 330 + (1 - e) * 30, 1, e)
+        # keyword pill
+        a = back(clamp((u - .15) / .35), 2)
+        fk = F(BLACK, 120); kw = tr_upper(self.kw)
+        P = Image.new('RGBA', (int(text_w(d, kw, fk)) + 100, 170), (0, 0, 0, 0)); pd = ImageDraw.Draw(P)
+        pd.rounded_rectangle((0, 0, P.size[0] - 1, 169), 36, fill=YEL); pd.text((50, 16), kw, font=fk, fill=INK)
+        P = P.rotate(-3, Image.BICUBIC, expand=True)
+        paste_scaled(im, P, W / 2, 480, a)
+        L2 = text_layer([('YAZ', None)], f1, PAPER); paste_scaled(im, L2, W / 2, 630, 1, clamp((u - .3) * 3))
+        # comment input bar
+        y = 760; x0, x1 = 90, 990
+        rrect(d, (x0, y, x1, y + 120), 60, fill=(30, 33, 48), outline=(70, 74, 96), width=3)
+        d.ellipse((x0 + 22, y + 22, x0 + 98, y + 98), fill=(70, 74, 96))
+        d.text((x0 + 44, y + 30), 'S', font=F(BLACK, 46), fill=PAPER)
+        n = int(clamp((t - self.type_t) / (0.12 * len(self.kw))) * len(self.kw)) if t >= self.type_t else 0
+        typed = kw[:n]
+        if t < self.send_t + .1:
+            txt = typed if typed else 'Yorum ekle…'
+            d.text((x0 + 130, y + 32), txt, font=F(BLACK if typed else MED, 48), fill=PAPER if typed else MUTE)
+            if typed and int(t * 3) % 2 == 0 and t < self.send_t:
+                cx = x0 + 136 + text_w(d, typed, F(BLACK, 48)); d.rectangle((cx, y + 34, cx + 5, y + 90), fill=YEL)
+            col = YEL if n == len(self.kw) else (70, 74, 96)
+            d.text((x1 - 130, y + 36), 'Paylaş', font=F(HEAVY, 40), fill=col)
+        else:
+            d.text((x0 + 130, y + 32), 'Yorum gönderildi', font=F(MED, 44), fill=MUTE)
+            icon_check(d, x1 - 70, y + 60, 22, GRN, 9, clamp((t - self.send_t) / .3))
+        # DM notification banner
+        if t >= self.dm_t:
+            v = ease_out((t - self.dm_t) / .35)
+            by = 900 + (1 - v) * 60
+            rrect(d, (x0, by, x1, by + 150), 34, fill=PAPER)
+            d.ellipse((x0 + 26, by + 30, x0 + 116, by + 120), fill=INK)
+            d.text((x0 + 48, by + 46), 'tp', font=F(BLACK, 42), fill=YEL)
+            d.text((x0 + 140, by + 26), 'tugpiksel', font=F(BLACK, 40), fill=INK)
+            d.text((x0 + 140, by + 80), self.s.get('dm_text', 'İşte liste, hepsi burada →'), font=F(MED, 36), fill=(60, 60, 70))
+            d.text((x1 - 110, by + 30), 'şimdi', font=F(MED, 28), fill=(120, 120, 130))
         return im
 
 class SonraCTA(Beat):
@@ -627,7 +678,7 @@ class SonraCTA(Beat):
                     paste_scaled(im, bb, x0 + k * (bw + gap) + bw / 2, 820 + (1 - a3) * 30, 1, a3)
         return im
 
-TYPES = {'bars': Bars, 'steps': Steps, 'sonra_cta': SonraCTA, 'photo': Photo, 'slam': Slam, 'range': Range, 'question': Question, 'phone': Phone, 'chart': Chart, 'cta': CTA}
+TYPES = {'comment_cta': CommentCTA, 'bars': Bars, 'steps': Steps, 'sonra_cta': SonraCTA, 'photo': Photo, 'slam': Slam, 'range': Range, 'question': Question, 'phone': Phone, 'chart': Chart, 'cta': CTA}
 
 # ======================= main =======================
 def main():

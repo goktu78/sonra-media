@@ -292,7 +292,8 @@ class Range(Beat):
 class Question(Beat):
     def setup(self):
         self.ans = self.sub_t('answer_at', .65)
-        self.sfx += [(self.t0, 'whoosh_3', -10), (self.t0 + .1, 'question', -10), (self.ans, 'wrong', -9)]
+        self.atext = self.s.get('answer', 'HAYIR'); self.acol = tuple(self.s.get('answer_color', RED))
+        self.sfx += [(self.t0, 'whoosh_3', -10), (self.t0 + .1, 'question', -10), (self.ans, self.s.get('answer_sfx', 'wrong'), -9)]
     def render(self, t):
         im = BG.copy(); d = ImageDraw.Draw(im); u = t - self.t0
         f = F(BLACK, 104)
@@ -303,9 +304,12 @@ class Question(Beat):
             paste_scaled(im, L, W / 2, y + k * 118 + (1 - a) * 40, 1, a)
         if t >= self.ans:
             v = (t - self.ans) / .22
-            st = Image.new('RGBA', (560, 220), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
-            rrect(sd, (10, 10, 550, 210), 30, outline=RED, width=14)
-            fs = F(BLACK, 130); sd.text(((560 - sd.textlength('HAYIR', font=fs)) / 2, 18), 'HAYIR', font=fs, fill=RED)
+            fs = F(BLACK, 130); tw = int(ImageDraw.Draw(Image.new('RGB', (1, 1))).textlength(self.atext, font=fs))
+            sw = max(560, tw + 90)
+            st = Image.new('RGBA', (sw, 220), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
+            rrect(sd, (10, 10, sw - 10, 210), 30, outline=self.acol, width=14)
+            sd.text(((sw - tw) / 2, 18), self.atext, font=fs, fill=self.acol)
+            if sw > W - 80: st = st.resize((W - 80, int(220 * (W - 80) / sw)), Image.BICUBIC)
             st = st.rotate(-8, Image.BICUBIC, expand=True)
             paste_scaled(im, st, W / 2, 850, 1 + 0.8 * (1 - ease_out(v)), clamp(v * 2))
         return im
@@ -466,6 +470,72 @@ class CTA(Beat):
         return im
 
 
+class Bars(Beat):
+    """comparison bars. items: [[label, sublabel, value0..1, "bad"|"good"|null, at_word|null]]"""
+    def setup(self):
+        self.sfx.append((self.t0, 'whoosh_1', -10))
+        self.items = self.s['items']; self.ts = []
+        for k, it in enumerate(self.items):
+            at = it[4] if len(it) > 4 else None
+            if at:
+                i = find_word(self.words, at, self.ctx['anchor_idx']); tt = self.words[i][1]
+            else:
+                tt = self.t0 + .35 + k * .35
+            self.ts.append(tt)
+            self.sfx.append((tt, 'error' if it[3] == 'bad' else ('confirm' if it[3] == 'good' else 'pop'), -9 if it[3] else -12))
+    def render(self, t):
+        im = BG.copy(); d = ImageDraw.Draw(im); u = t - self.t0; e = ease_out(u / .4)
+        x0, x1 = 110, 970
+        d.text((x0, 220 + (1 - e) * 30), tr_upper(self.s.get('title', '')), font=F(SEMI, 34), fill=MUTE)
+        d.text((x0, 265 + (1 - e) * 30), self.s.get('head', ''), font=F(BLACK, 70), fill=PAPER)
+        y = 420
+        for k, (lab, sub, val, kind, *_) in enumerate(self.items):
+            a = ease_out((t - self.ts[k]) / .45)
+            col = RED if kind == 'bad' else (GRN if kind == 'good' else (120, 126, 150))
+            d.text((x0, y), lab, font=F(BLACK, 50), fill=PAPER if a > 0 else (70, 74, 96))
+            d.text((x0, y + 62), sub, font=F(MED, 32), fill=MUTE)
+            by = y + 112
+            rrect(d, (x0, by, x1, by + 64), 32, fill=(30, 33, 48))
+            if a > 0:
+                w = max(64, (x1 - x0) * val * a)
+                rrect(d, (x0, by, x0 + w, by + 64), 32, fill=col)
+                if kind and a > .9:
+                    tag = self.s.get('tags', {}).get(kind, 'EN HIZLI' if kind == 'bad' else 'EN İYİ')
+                    f = F(HEAVY, 32); tw = text_w(d, tag, f)
+                    if tw + 48 < w: d.text((x0 + w - tw - 24, by + 12), tag, font=f, fill=INK)
+                    else: d.text((x0 + w + 20, by + 12), tag, font=f, fill=col)
+            y += 205
+        return im
+
+class Steps(Beat):
+    """numbered steps. items: [[text, at_word]]"""
+    def setup(self):
+        self.sfx.append((self.t0, 'whoosh_2', -10))
+        self.ts = []
+        for k, (txt, at) in enumerate(self.s['items']):
+            i = find_word(self.words, at, self.ctx['anchor_idx']); tt = self.words[i][1]
+            self.ts.append(tt); self.sfx += [(tt, 'pop', -9), (tt + .25, 'tick', -14)]
+    def render(self, t):
+        im = BG.copy(); d = ImageDraw.Draw(im); u = t - self.t0; e = ease_out(u / .4)
+        x0 = 110
+        d.text((x0, 220 + (1 - e) * 30), tr_upper(self.s.get('title', '')), font=F(SEMI, 34), fill=MUTE)
+        d.text((x0, 265 + (1 - e) * 30), self.s.get('head', ''), font=F(BLACK, 70), fill=PAPER)
+        y = 430; n = len(self.s['items'])
+        cur = max([k for k in range(n) if t >= self.ts[k]] or [-1])
+        for k, (txt, _) in enumerate(self.s['items']):
+            a = ease_out((t - self.ts[k]) / .35); on = a > 0
+            done = k < cur
+            rrect(d, (x0 - (1 - a) * 30 if on else x0, y, 970, y + 128), 30,
+                  fill=(36, 40, 58) if on else (22, 24, 36), outline=YEL if k == cur else None, width=4)
+            cx, cy = x0 + 70, y + 64
+            d.ellipse((cx - 40, cy - 40, cx + 40, cy + 40), fill=(GRN if done else YEL) if on else (44, 47, 66))
+            if done: icon_check(d, cx, cy, 20, INK, 9)
+            else:
+                f = F(BLACK, 46); s = str(k + 1); d.text((cx - text_w(d, s, f) / 2, cy - 30), s, font=f, fill=INK if on else MUTE)
+            d.text((x0 + 140, y + 34), txt, font=F(BLACK, 50), fill=PAPER if on else (70, 74, 96))
+            y += 150
+        return im
+
 class SonraCTA(Beat):
     """Share sheet -> ••• -> Sonra'ya Kaydet -> auto category toast -> logo + store badges"""
     def setup(self):
@@ -557,7 +627,7 @@ class SonraCTA(Beat):
                     paste_scaled(im, bb, x0 + k * (bw + gap) + bw / 2, 820 + (1 - a3) * 30, 1, a3)
         return im
 
-TYPES = {'sonra_cta': SonraCTA, 'photo': Photo, 'slam': Slam, 'range': Range, 'question': Question, 'phone': Phone, 'chart': Chart, 'cta': CTA}
+TYPES = {'bars': Bars, 'steps': Steps, 'sonra_cta': SonraCTA, 'photo': Photo, 'slam': Slam, 'range': Range, 'question': Question, 'phone': Phone, 'chart': Chart, 'cta': CTA}
 
 # ======================= main =======================
 def main():

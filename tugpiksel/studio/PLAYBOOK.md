@@ -49,7 +49,7 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 - Senaryo 15–22 sn (~40–50 kelime): kanca → listenin maddelerinin SADECE adları → "…tam haliyle istiyorsan, yoruma LİSTE yaz, sana mesajla göndereyim." (Seslendirmede "liste" küçük; altyazıda LİSTE.) sonra_cta YOK.
 - Sahne akışı: photo → slam → steps (madde adları) → `comment_cta` {keyword:"LİSTE", type_at:"liste", dm_at:"mesajla", dm_text:"İşte …, hepsi burada →"}.
 - `tugpiksel/LISTE.md` dosyasının EN ÜSTÜNE (başlık + sonra. satırının altına, ilk `---`'den sonra) yeni bölüm ekle: `## <tarih> — <başlık>` ve maddelerin tam, kopyalanabilir, gerçekten işe yarar içeriği (kod bloklarıyla). Eski bölümleri silme. Bilgiyi doğrula.
-- Dosya `tugpiksel/YYYY-MM-DD-e.mp4`. Buffer'da yalnız Instagram (reel, shouldShareToFeed true, isAiGenerated false), 20:30. Açıklama: kanca + madde adları + "👇 Yoruma LİSTE yaz, tam halini DM'den göndereyim. Beklemek istemeyen: liste profilimdeki linkte 🔗" + 5–6 hashtag + görsel kredisi.
+- Dosya `tugpiksel/YYYY-MM-DD-e.mp4`. Buffer'da yalnız Instagram (reel, shouldShareToFeed true, isAiGenerated false), 20:30. Açıklama: kanca + madde adları + "👇 Yoruma LİSTE yaz, tam halini DM'den göndereyim." + 5–6 hashtag + görsel kredisi.
 
 ## Story (iki günde bir, sadece Instagram) — ayrı görev çalıştırır
 - 3 kare, `scripts/stories.py SPEC OUTDIR` (spec örneği: `tugpiksel/stories/2026-12-06/spec.json`; tipler cover / question / link).

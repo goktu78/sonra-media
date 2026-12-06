@@ -7,7 +7,7 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 ## Sabitler
 - ElevenLabs ses: `Göktuğ` — voice_id `QS6dpDGyikBW7Tj1qltx`, model `eleven_v4`, generations_count 1. Tek seslendirme ≈ 500–600 kredi (günde 2); görsel/video ÜRETME (kredi yetmez).
 - Buffer (tugpiksel konnektörü): organizasyon `6b153cb2ce16925a772d1601`
-  - TikTok `6b153d355ead0a865d3070f8`, Instagram `6b153d125ead0a865d307027` (reel, shouldShareToFeed true), YouTube `6b153d265ead0a865d30709f` (short, categoryId 28)
+  - TikTok `6b153d355ead0a865d3070f8`, Instagram `6b153d125ead0a865d307027` (reel, shouldShareToFeed true), YouTube `6b153d265ead0a865d30709f` (short, categoryId 28 teknoloji / 26 nasıl yapılır-ev-mutfak)
 - Medya barındırma: public repo `goktu78/sonra-media`, klasör `tugpiksel/`, dosyalar `YYYY-MM-DD-1.mp4` (13:00) ve `YYYY-MM-DD-2.mp4` (19:00); URL `https://raw.githubusercontent.com/goktu78/sonra-media/main/tugpiksel/<dosya>`. Dosya < 50 MB olmalı.
 - Fontlar: sistemdeki Inter / Inter Display. Ses efektleri: `sfx/` (Kenney CC0 + sentez).
 
@@ -36,7 +36,7 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
    Her 2–4 sn'de sahne değişsin. Konu yeni bir grafik istiyorsa (karşılaştırma, sayaç, liste) engine.py'ye aynı tasarım diliyle yeni Beat sınıfı ekle (renkler INK/PAPER/YEL/RED/GRN, Inter Display, her olaya bağlı bir sfx) ve repo'ya geri yaz.
 6. **Render** — `STUDIO=$PWD python3 scripts/engine.py work/spec.json work/out.mp4` (~1 dk). Kelime zamanları `work/out.mp4.json`'da.
 7. **Kontrol** — en kalabalık 4–6 anı ffmpeg ile kare olarak al, gerçekten bak: taşan yazı, üst üste binen öğe, yanlış zamanlanmış sahne yok. Sorun varsa düzelt, tekrar render.
-8. **Yükle** — `cp work/out.mp4 ../YYYY-MM-DD-1.mp4`, commit, `git -c push.negotiate=true push`. raw URL'nin 200 döndüğünü kontrol et.
+8. **Yükle** — `cp work/out.mp4 ../YYYY-MM-DD-1.mp4`, commit, `git -c push.negotiate=true push`. raw URL'nin 200 döndüğünü kontrol et. Buffer'a commit SHA'lı adresi ver (`https://raw.githubusercontent.com/goktu78/sonra-media/<git rev-parse HEAD>/tugpiksel/<dosya>`) — main adresi push sonrası birkaç dakika önbellekten 404 dönebiliyor. Push reddedilirse: `git fetch --depth=50 origin main && git rebase origin/main` sonra tekrar push.
 9. **Paylaş** — her video 3 kanala aynı anda `customScheduled`: 1. video 13:00, 2. video 19:00 (+03:00); saat geçtiyse sıradaki boş saat ya da şimdi+15 dk. `isAiGenerated: false` (Göktuğ'un tercihi: AI etiketi yok). Buffer ücretsiz plan en fazla 10 zamanlanmış gönderi tutar.
    - Metin: kanca cümlesi + 1–2 cümle özet + "Kaydet, lazım olacak 📌" + 4–8 Türkçe hashtag (#pratikbilgi her zaman). Instagram ve YouTube açıklamasına görsel kredisi: "Görseller: <yazar> (<lisans>) / Wikimedia Commons".
    - YouTube başlığı: konu + emoji + #shorts.
